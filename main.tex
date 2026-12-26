@@ -4,6 +4,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Kamiar Asgari}}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -20,7 +21,7 @@
 
 \title{Optimal Regret for Online Storage Control\\
 via Cumulative Policies}
-\author{Kamiar Asgari \and Michael J. Neely}
+\author{Kamiar Asgari}
 \date{}
 
 \begin{document}
@@ -49,6 +50,14 @@ $\alpha\in[1/2,1)$, $T\ge8$, and the positive cost constants are fixed.
 This identifies the joint horizon and retention-time dependence for
 these policy benchmarks.
 \end{abstract}
+
+\begin{quote}
+\small
+\textbf{Generative AI disclosure.}
+I used Astra GPT-6 (OpenAI) throughout this work, except for the core
+research idea. The model generated most of the mathematical development,
+derivations, proofs, and manuscript text.
+\end{quote}
 
 \section{Introduction}
 
@@ -1604,16 +1613,6 @@ The optimality statement concerns these policy benchmarks under
 full cost feedback and without active capacity saturation; the
 lower bound holds even when the controller is any causal feasible
 algorithm.
-
-\section*{Acknowledgments}
-
-\paragraph{Generative AI disclosure.}
-Except for the core research idea, this work---including the mathematical
-development, derivations, proofs, and manuscript text---was generated
-predominantly using Astra GPT-6 (OpenAI). This use of generative AI
-extended throughout the manuscript. The authors retain full responsibility
-for all content, including the correctness and originality of the results,
-the accuracy of the citations, and the conclusions.
 
 \bibliographystyle{plain}
 \bibliography{references}
